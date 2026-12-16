@@ -1,0 +1,4251 @@
+{
+  "genere_le": "2026-12-16T01:42:16",
+  "source": "anti-crise.fr/les-catalogues-avec-optimisations",
+  "avertissement": "Données agrégées depuis anti-crise.fr — source secondaire et remplaçable. Vérifiez la disponibilité en magasin.",
+  "nb_offres": 151,
+  "catalogues": [
+    {
+      "enseigne": "Auchan",
+      "titre": "Le blanc",
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "nb_offres": 12
+    },
+    {
+      "enseigne": "Auchan Supermarché",
+      "titre": "Bons prix de fin d'année",
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "nb_offres": 24
+    },
+    {
+      "enseigne": "Aldi",
+      "titre": "Fêtes de la tentation",
+      "debut": "2026-12-22",
+      "fin": "2026-12-28",
+      "url": "https://anti-crise.fr/catalogue/catalogue-aldi-du-22-au-28-decembre-2026/",
+      "nb_offres": 1
+    },
+    {
+      "enseigne": "Carrefour",
+      "titre": "Le réveillon",
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "nb_offres": 24
+    },
+    {
+      "enseigne": "Carrefour Market",
+      "titre": "Autour du fromage",
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "nb_offres": 18
+    },
+    {
+      "enseigne": "Intermarché",
+      "titre": "Version Hyper",
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "nb_offres": 32
+    },
+    {
+      "enseigne": "Hyper U",
+      "titre": "Repas de fêtes",
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "nb_offres": 12
+    },
+    {
+      "enseigne": "Super U",
+      "titre": "Repas de fêtes",
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "nb_offres": 12
+    },
+    {
+      "enseigne": "Leclerc",
+      "titre": "Saveurs de fin d'année",
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "nb_offres": 26
+    }
+  ],
+  "offres": [
+    {
+      "id": "25fe2989a2bb",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "LE CHAT",
+      "produit": "Lessive Discs",
+      "quantite": "1",
+      "prix": 13.7,
+      "promo": -5.48,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 5.22,
+      "remise_pct": 62,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-chat-de-3-euro-avec-la-belle-adresse-11/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "3ab39b60e452",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "LE CHAT",
+      "produit": "Lessive liquide Excellence",
+      "quantite": "1",
+      "prix": 9.13,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 2.48,
+      "remise_pct": 73,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-chat-de-3-euro-avec-la-belle-adresse-13/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "40116f121872",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "LE CHAT",
+      "produit": "Lessive liquide Sensitive",
+      "quantite": "1",
+      "prix": 28.23,
+      "promo": -11.29,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 13.94,
+      "remise_pct": 51,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-chat-de-3-euro-avec-la-belle-adresse-15/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "21cdad6f3aff",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "X-TRA",
+      "produit": "Capsules Total",
+      "quantite": "2",
+      "prix": 15.98,
+      "promo": -6.39,
+      "mecanique": null,
+      "opti": -2.2,
+      "prix_final": 7.39,
+      "remise_pct": 54,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-2-2-euro-avec-la-belle-adresse/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "4d4300f6281b",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "X-TRA",
+      "produit": "Lessive liquide Evasion",
+      "quantite": "1",
+      "prix": 24.18,
+      "promo": -9.67,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 11.51,
+      "remise_pct": 52,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a12cf6b8566f",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "X-TRA",
+      "produit": "Capsules évasion",
+      "quantite": "1",
+      "prix": 7.93,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 4.93,
+      "remise_pct": 38,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b23dfafcb38b",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "MIR",
+      "produit": "Lessive liquide",
+      "quantite": "2",
+      "prix": 12.9,
+      "promo": -5.16,
+      "mecanique": null,
+      "opti": -6.0,
+      "prix_final": 1.74,
+      "remise_pct": 86,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-mir-de-3-euro-avec-la-belle-adresse-3/"
+        },
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-mir-de-3-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "cb00b08afa21",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 37,
+      "marque": "maison VERTE",
+      "produit": "Lessive liquide",
+      "quantite": "1",
+      "prix": 5.29,
+      "promo": -2.12,
+      "mecanique": null,
+      "opti": -2.5,
+      "prix_final": 0.67,
+      "remise_pct": 87,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maison-verte-de-2-5-euro-avec-la-belle-adresse-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "bd158109fa84",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page38",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-38.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 38,
+      "marque": "X-TRA",
+      "produit": "Lessive liquide express",
+      "quantite": "1",
+      "prix": 5.99,
+      "promo": -2.4,
+      "mecanique": null,
+      "opti": -2.5,
+      "prix_final": 1.09,
+      "remise_pct": 82,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-2-5-euro-avec-la-belle-adresse-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5a9a68d88793",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page40",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-40.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 40,
+      "marque": "DECOLOR STOP",
+      "produit": "Lingettes anti-décoloration",
+      "quantite": "1",
+      "prix": 9.95,
+      "promo": -3.98,
+      "mecanique": null,
+      "opti": -2.3,
+      "prix_final": 3.67,
+      "remise_pct": 63,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-decolor-stop-de-2-3-euro-avec-la-belle-adresse/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "305e371080bf",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page40",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-40.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 40,
+      "marque": "K2r",
+      "produit": "Spray détachant",
+      "quantite": "2",
+      "prix": 7.98,
+      "promo": -3.19,
+      "mecanique": null,
+      "opti": -1.5,
+      "prix_final": 3.29,
+      "remise_pct": 59,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-k2r-de-1-5-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b30bb0019531",
+      "enseigne": "Auchan",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-du-26-decembre-2026-au-05-janvier-2027-le-blanc/#page48",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan2612202605012026S0C0le-blanc-48.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-05",
+      "page": 48,
+      "marque": "X-TRA",
+      "produit": "Lessive liquide total",
+      "quantite": "1",
+      "prix": 16.24,
+      "promo": -6.5,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 6.74,
+      "remise_pct": 58,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "223abdb7e0b4",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page9",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-9.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 9,
+      "marque": "Herta",
+      "produit": "Jambon",
+      "quantite": "2",
+      "prix": 9.98,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 8.98,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "00e57c4b8c75",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page22",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-22.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 22,
+      "marque": "EntreMont",
+      "produit": "Raclette",
+      "quantite": "2",
+      "prix": 8.5,
+      "promo": -2.55,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 5.35,
+      "remise_pct": 37,
+      "sources": [
+        {
+          "label": "Défis Waaoh!",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/entremont-de-0-60e-a-0-60e-de-reduction-jusquau-30-11-2026-offre-de-remboursement-sur-pc-et-application-sur-defis-waaoh/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "c7798c0c7eb9",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page22",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-22.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 22,
+      "marque": "Galbani",
+      "produit": "Mozzarella Di Bufala mini",
+      "quantite": "2",
+      "prix": 5.98,
+      "promo": -1.79,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 2.19,
+      "remise_pct": 63,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-galbani-de-1-euro-avec-envie-de-bien-manger-3/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/galbani-1-e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "e28debd944e7",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page14",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-14.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 14,
+      "marque": "VAHINE",
+      "produit": "Kit galette des rois",
+      "quantite": "2",
+      "prix": 5.78,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 4.98,
+      "remise_pct": 14,
+      "sources": [
+        {
+          "label": "Défis Waaoh!",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/vahine-de-0-80e-a-0-80e-de-reduction-jusquau-31-08-2026-offre-de-remboursement-sur-pc-et-application-sur-defis-waaoh/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "450fe447badc",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page16",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-16.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 16,
+      "marque": "CHARAL",
+      "produit": "Steacks hachés",
+      "quantite": "1",
+      "prix": 5.19,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 4.19,
+      "remise_pct": 19,
+      "sources": [
+        {
+          "label": "Charal",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-charal-de-1-euro-avec-charal-3/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d270bfd51bb3",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page17",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-17.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 17,
+      "marque": "Socopa",
+      "produit": "Chipolatas",
+      "quantite": "1",
+      "prix": 3.79,
+      "promo": -1.14,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 2.05,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-socopa-de-0-6-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "cd3ce6957970",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page25",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-25.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 25,
+      "marque": "Herta",
+      "produit": "Knacki",
+      "quantite": "2",
+      "prix": 3.98,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 2.98,
+      "remise_pct": 25,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d90a41047295",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page23",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-23.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 23,
+      "marque": "Bridélice",
+      "produit": "Crème liquide",
+      "quantite": "2",
+      "prix": 3.0,
+      "promo": -0.9,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 1.5,
+      "remise_pct": 50,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bridelice-0-6-e-de-reduction-jusquau-28-02-2027-bon-de-reduction-en-magasin/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "19881c4e20f9",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page23",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-23.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 23,
+      "marque": "Danette",
+      "produit": "Crème dessert Pop",
+      "quantite": "2",
+      "prix": 4.96,
+      "promo": -1.24,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 3.22,
+      "remise_pct": 35,
+      "sources": [
+        {
+          "label": "Défis Waaoh!",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/danette-de-0-50e-a-0-50e-de-reduction-jusquau-31-08-2026-offre-de-remboursement-sur-pc-et-application-sur-defis-waaoh/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "77480d8bbebd",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page22",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-22.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 22,
+      "marque": "iSTARA",
+      "produit": "Fromage ossau-iraty",
+      "quantite": "1",
+      "prix": 3.69,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 2.49,
+      "remise_pct": 33,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-istara-de-0-6-euro-avec-envie-de-bien-manger/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/istara-0-6-e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "65f1ad244847",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page22",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-22.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 22,
+      "marque": "EntreMont",
+      "produit": "Emmental râpé",
+      "quantite": "2",
+      "prix": 6.58,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 5.98,
+      "remise_pct": 9,
+      "sources": [
+        {
+          "label": "Défis Waaoh!",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/entremont-de-0-60e-a-0-60e-de-reduction-jusquau-30-11-2026-offre-de-remboursement-sur-pc-et-application-sur-defis-waaoh/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "cc27599f1d97",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 31,
+      "marque": "Filipinos",
+      "produit": "Biscuits enrobés",
+      "quantite": "2",
+      "prix": 3.38,
+      "promo": -1.01,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 1.57,
+      "remise_pct": 54,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-filipinos-de-0-4-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "77694915b181",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 31,
+      "marque": "blédina",
+      "produit": "Pots complets",
+      "quantite": "2",
+      "prix": 4.22,
+      "promo": -1.06,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 2.37,
+      "remise_pct": 44,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-bledina-de-0-4-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5d379cfe20b3",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page11",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-11.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 11,
+      "marque": "Lipton",
+      "produit": "Thé glacé pétillant",
+      "quantite": "1",
+      "prix": 1.48,
+      "promo": -0.44,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 0.04,
+      "remise_pct": 98,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-lipton-de-0-5-euro-avec-fidme-courses-7/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-lipton-de-0-5-euro-9/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "16533726dfbf",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 31,
+      "marque": "blédina",
+      "produit": "Les brassés",
+      "quantite": "2",
+      "prix": 3.76,
+      "promo": -0.94,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 2.02,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-bledina-de-0-4-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2faac26422a6",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "MIR",
+      "produit": "Lessive liquide",
+      "quantite": "2",
+      "prix": 12.9,
+      "promo": -5.16,
+      "mecanique": null,
+      "opti": -6.0,
+      "prix_final": 1.74,
+      "remise_pct": 86,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-mir-de-3-euro-avec-la-belle-adresse-3/"
+        },
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-mir-de-3-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "4f7f5d937a52",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "LE CHAT",
+      "produit": "Lessive liquide Sensitive",
+      "quantite": "1",
+      "prix": 28.23,
+      "promo": -11.29,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 13.94,
+      "remise_pct": 51,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-chat-de-3-euro-avec-la-belle-adresse-15/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "707bddb0a1a0",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "LE CHAT",
+      "produit": "Lessive liquide Excellence",
+      "quantite": "1",
+      "prix": 9.13,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 2.48,
+      "remise_pct": 73,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-chat-de-3-euro-avec-la-belle-adresse-13/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "358b9be9777c",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "DECOLOR STOP",
+      "produit": "Lingettes",
+      "quantite": "1",
+      "prix": 5.98,
+      "promo": -2.39,
+      "mecanique": null,
+      "opti": -1.4,
+      "prix_final": 2.19,
+      "remise_pct": 63,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-decolor-stop-de-1-4-euro-avec-la-belle-adresse/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "4607e1471f3b",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "X-TRA",
+      "produit": "Lessive liquide total",
+      "quantite": "2",
+      "prix": 12.58,
+      "promo": -5.03,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 4.55,
+      "remise_pct": 64,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "ec095e22af84",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page36",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-36.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 36,
+      "marque": "X-TRA",
+      "produit": "Capsules évasion",
+      "quantite": "1",
+      "prix": 7.93,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 4.93,
+      "remise_pct": 38,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "10fcc6b2de6f",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page37",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-37.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 37,
+      "marque": "K2r",
+      "produit": "Détachant spray",
+      "quantite": "2",
+      "prix": 7.98,
+      "promo": -3.19,
+      "mecanique": null,
+      "opti": -1.5,
+      "prix_final": 3.29,
+      "remise_pct": 59,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-k2r-de-1-5-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2c49ea3f5673",
+      "enseigne": "Auchan Supermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-auchan-supermarche-du-26-decembre-2026-au-09-janvier-2027/#page40",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025auchan-supermarche2612202609012027S0C0bons-prix-de-fin-dannee-40.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-26",
+      "fin": "2027-01-09",
+      "page": 40,
+      "marque": "X-TRA",
+      "produit": "Lessive liquide Evasion",
+      "quantite": "2",
+      "prix": 16.12,
+      "promo": -6.45,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 6.67,
+      "remise_pct": 59,
+      "sources": [
+        {
+          "label": "La Belle Adresse",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-x-tra-de-3-euro-avec-la-belle-adresse-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "31c00c902b4e",
+      "enseigne": "Aldi",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-aldi-du-22-au-28-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-aldi-du-22-au-28-decembre-2026/#page17",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025aldi2212202628122026S0C0fetes-de-la-tentation-17.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-28",
+      "page": 17,
+      "marque": "Colgate",
+      "produit": "Dentifrice",
+      "quantite": "3",
+      "prix": 6.75,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.68,
+      "prix_final": 6.08,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-colgate-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d3baff2b065c",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page6",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-6.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 6,
+      "marque": "LES PATISSIERS DE TOURAINE",
+      "produit": "Soufflé au Boursin",
+      "quantite": "1",
+      "prix": 3.59,
+      "promo": -1.08,
+      "mecanique": null,
+      "opti": -0.9,
+      "prix_final": 1.61,
+      "remise_pct": 55,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-les-patissiers-de-touraine-de-0-9-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a38f0cbf544d",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page9",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-9.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 9,
+      "marque": "Jacquet",
+      "produit": "Toasts ronds",
+      "quantite": "3",
+      "prix": 4.02,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.4,
+      "prix_final": 3.62,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-jacquet-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "6c2e56273b9b",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page10",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-10.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 10,
+      "marque": "PRESIDENT",
+      "produit": "Beurre moulé",
+      "quantite": "2",
+      "prix": 5.98,
+      "promo": -1.79,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 2.99,
+      "remise_pct": 50,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-president-de-0-6-euro-avec-envie-de-bien-manger-2/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/president-0-6-e-de-reduction-jusquau-31-12-2024-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "0ac08e001546",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page13",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-13.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 13,
+      "marque": "SOIGNON",
+      "produit": "Bûche de chèvre",
+      "quantite": "1",
+      "prix": 3.26,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.4,
+      "prix_final": 2.86,
+      "remise_pct": 12,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-soignon-de-0-4-euro-17/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a77966b3ce78",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page13",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-13.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 13,
+      "marque": "SOCIETE",
+      "produit": "Roquefort douceur",
+      "quantite": "1",
+      "prix": 2.45,
+      "promo": -0.74,
+      "mecanique": null,
+      "opti": -1.6,
+      "prix_final": 0.12,
+      "remise_pct": 95,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-societe-de-0-8-euro-avec-envie-de-bien-manger/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/societe-0-8-e-de-reduction-jusquau-31-12-2024-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "6228276f733e",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page13",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-13.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 13,
+      "marque": "Fromagerie Milleret",
+      "produit": "Roucoulons boisé",
+      "quantite": "1",
+      "prix": 5.69,
+      "promo": -1.71,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 2.98,
+      "remise_pct": 48,
+      "sources": [
+        {
+          "label": "Milleret",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-fromagerie-milleret-de-1-euro-avec-milleret-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "26ae2d1bd513",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page30",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-30.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 30,
+      "marque": "BIGARD",
+      "produit": "Filet mignon",
+      "quantite": "1",
+      "prix": 10.99,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.2,
+      "prix_final": 8.79,
+      "remise_pct": 20,
+      "sources": [
+        {
+          "label": "Bigard",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bigard-2-20-e-de-reduction-jusquau-31-12-2024-bon-de-reduction-a-imprimer-sur-bigard/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "3c19e11fd349",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 31,
+      "marque": "Tendriade",
+      "produit": "Paupiettes",
+      "quantite": "2",
+      "prix": 31.18,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -3.12,
+      "prix_final": 28.06,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-tendriade-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "e8c7aee5b1b2",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page47",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-47.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 47,
+      "marque": "Loué",
+      "produit": "Cuisses de poulet",
+      "quantite": "2",
+      "prix": 14.58,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 10.44,
+      "remise_pct": 28,
+      "sources": [
+        {
+          "label": "Loué",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-loue-de-0-5-euro-avec-loue-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "0ab93346efe6",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page48",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-48.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 48,
+      "marque": "Maître CoQ",
+      "produit": "Gourmandise de volaille",
+      "quantite": "2",
+      "prix": 18.38,
+      "promo": -4.6,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 11.79,
+      "remise_pct": 36,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5d944473c5d2",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page50",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-50.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 50,
+      "marque": "OLD EL PASO",
+      "produit": "Wraps de blé",
+      "quantite": "2",
+      "prix": 4.78,
+      "promo": -1.63,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 2.15,
+      "remise_pct": 55,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-old-el-paso-de-0-5-euro-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "739a83ffeab6",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page50",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-50.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 50,
+      "marque": "Herta",
+      "produit": "Knacki",
+      "quantite": "2",
+      "prix": 6.18,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 5.18,
+      "remise_pct": 16,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "68cff1f8f8c4",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page51",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-51.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 51,
+      "marque": "Holland Master",
+      "produit": "Gouda",
+      "quantite": "2",
+      "prix": 15.4,
+      "promo": -3.85,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 10.35,
+      "remise_pct": 33,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-holland-master-de-0-6-euro-avec-fidme-courses/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "49ccb2a9ac52",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page52",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-52.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 52,
+      "marque": "iSTARA",
+      "produit": "Fromage ossau-iraty",
+      "quantite": "1",
+      "prix": 3.69,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 2.49,
+      "remise_pct": 33,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-istara-de-0-6-euro-avec-envie-de-bien-manger/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/istara-0-6-e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "e79090713b54",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page53",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-53.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 53,
+      "marque": "la Laitière",
+      "produit": "Riz au lait chocolat",
+      "quantite": "3",
+      "prix": 5.07,
+      "promo": -1.69,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 2.38,
+      "remise_pct": 53,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/la-laitiere-0-5-e-de-reduction-jusquau-31-12-2026-bon-de-reduction-a-imprimer-sur-envie-de-bien-manger/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/la-laitiere-0-5-e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-sur-edbm-remb-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "96c9dbd0c9e5",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page53",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-53.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 53,
+      "marque": "Mamie Nova",
+      "produit": "Yaourt fondant",
+      "quantite": "1",
+      "prix": 2.58,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.3,
+      "prix_final": 2.28,
+      "remise_pct": 12,
+      "sources": [
+        {
+          "label": "Mamie Nova",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-mamie-nova-de-0-3-euro-avec-mamie-nova-13/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "39f856a27129",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page54",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-54.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 54,
+      "marque": "Yoplait",
+      "produit": "Skyr à boire",
+      "quantite": "1",
+      "prix": 1.55,
+      "promo": -0.47,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 0.59,
+      "remise_pct": 62,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-yoplait-de-0-5-euro-avec-fidme-courses-3/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "aae00a4e52f5",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page54",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-54.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 54,
+      "marque": "PRESIDENT",
+      "produit": "Crème fouettée",
+      "quantite": "2",
+      "prix": 6.38,
+      "promo": -1.91,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 3.27,
+      "remise_pct": 49,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/president-0-6-e-de-reduction-jusquau-28-02-2027-bon-de-reduction-en-magasin/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5dd46892df7d",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page55",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-55.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 55,
+      "marque": "Bonne Maman",
+      "produit": "Confiture",
+      "quantite": "2",
+      "prix": 3.98,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 3.48,
+      "remise_pct": 13,
+      "sources": [
+        {
+          "label": "Challenge Fid",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bonne-maman-de-0-50e-a-0-50e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-challenge-fid/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5255bb3f245e",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page60",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-60.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 60,
+      "marque": "LE SAVOUREUX",
+      "produit": "Tartinable de thon",
+      "quantite": "2",
+      "prix": 3.78,
+      "promo": -1.13,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 1.85,
+      "remise_pct": 51,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-le-savoureux-de-0-4-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7b3b0ade4efc",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page65",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-65.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 65,
+      "marque": "CANARD",
+      "produit": "Gel déboucheur",
+      "quantite": "1",
+      "prix": 2.99,
+      "promo": -1.2,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 0.79,
+      "remise_pct": 73,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-canard-de-1-euro-3/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b51a23b74b8c",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page67",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-67.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 67,
+      "marque": "DryNites",
+      "produit": "Pyjama pants",
+      "quantite": "1",
+      "prix": 13.85,
+      "promo": -5.54,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 5.31,
+      "remise_pct": 62,
+      "sources": [
+        {
+          "label": "Drynites",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-drynites-de-3-euro-avec-drynites/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "63cc11979ae3",
+      "enseigne": "Carrefour",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-du-22-decembre-2026-au-04-janvier-2027/#page67",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour2212202604012027S0C0le-reveillon-67.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2027-01-04",
+      "page": 67,
+      "marque": "HUGGIES",
+      "produit": "Couches little movers",
+      "quantite": "1",
+      "prix": 17.95,
+      "promo": -7.18,
+      "mecanique": null,
+      "opti": -4.0,
+      "prix_final": 6.77,
+      "remise_pct": 62,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-huggies-de-4-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "865d93ecede5",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page10",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-10.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 10,
+      "marque": "Herta",
+      "produit": "Jambon",
+      "quantite": "2",
+      "prix": 6.76,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 5.76,
+      "remise_pct": 15,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1eca281ea66d",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page10",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-10.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 10,
+      "marque": "Aoste",
+      "produit": "Jambon Serrano",
+      "quantite": "2",
+      "prix": 6.7,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 5.9,
+      "remise_pct": 12,
+      "sources": [
+        {
+          "label": "Challenge Fid",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/aoste-de-0-80e-a-0-80e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-challenge-fid/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "ca8d97face5f",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page16",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-16.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 16,
+      "marque": "BIGARD",
+      "produit": "Paleron de boeuf",
+      "quantite": "1",
+      "prix": 8.5,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.2,
+      "prix_final": 6.3,
+      "remise_pct": 26,
+      "sources": [
+        {
+          "label": "Bigard",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bigard-2-20-e-de-reduction-jusquau-31-12-2024-bon-de-reduction-a-imprimer-sur-bigard/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "22912eeb88f4",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page16",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-16.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 16,
+      "marque": "CHARAL",
+      "produit": "Pavés marinés",
+      "quantite": "2",
+      "prix": 13.6,
+      "promo": -3.4,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 9.2,
+      "remise_pct": 32,
+      "sources": [
+        {
+          "label": "Charal",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-charal-de-1-euro-avec-charal-31/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "f678f52e8626",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page27",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-27.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 27,
+      "marque": "Maître CoQ",
+      "produit": "Gourmandise de volaille",
+      "quantite": "2",
+      "prix": 18.38,
+      "promo": -4.6,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 11.79,
+      "remise_pct": 36,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "98523d5d2855",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page27",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-27.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 27,
+      "marque": "Loué",
+      "produit": "Cuisses de poulet",
+      "quantite": "2",
+      "prix": 14.58,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 10.44,
+      "remise_pct": 28,
+      "sources": [
+        {
+          "label": "Loué",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-loue-de-0-5-euro-avec-loue-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d6b495e74027",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page27",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-27.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 27,
+      "marque": "le Gaulois",
+      "produit": "Pilon de poulet",
+      "quantite": "1",
+      "prix": 2.25,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 1.25,
+      "remise_pct": 44,
+      "sources": [
+        {
+          "label": "Le Gaulois",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-le-gaulois-de-1-euro-avec-le-gaulois-13/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "49e8b685d52e",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page28",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-28.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 28,
+      "marque": "Maître CoQ",
+      "produit": "Pep's box",
+      "quantite": "1",
+      "prix": 5.5,
+      "promo": -1.1,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 3.4,
+      "remise_pct": 38,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-1-euro-avec-maitre-coq-22/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "592ae8bd7613",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page29",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-29.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 29,
+      "marque": "LES PATISSIERS DE TOURAINE",
+      "produit": "Soufflé au Boursin",
+      "quantite": "1",
+      "prix": 3.59,
+      "promo": -1.08,
+      "mecanique": null,
+      "opti": -0.9,
+      "prix_final": 1.61,
+      "remise_pct": 55,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-les-patissiers-de-touraine-de-0-9-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "93940c2c684f",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page32",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-32.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 32,
+      "marque": "PRESIDENT",
+      "produit": "Emmental",
+      "quantite": "5",
+      "prix": 22.75,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.28,
+      "prix_final": 20.48,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-president-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "36bed7a78cab",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page33",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-33.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 33,
+      "marque": "SOCIETE",
+      "produit": "Roquefort douceur",
+      "quantite": "1",
+      "prix": 2.45,
+      "promo": -0.74,
+      "mecanique": null,
+      "opti": -1.6,
+      "prix_final": 0.12,
+      "remise_pct": 95,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-societe-de-0-8-euro-avec-envie-de-bien-manger/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/societe-0-8-e-de-reduction-jusquau-31-12-2024-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "f901f43a2280",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page34",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-34.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 34,
+      "marque": "Bridélice",
+      "produit": "Crème liquide",
+      "quantite": "2",
+      "prix": 5.18,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 4.58,
+      "remise_pct": 12,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bridelice-0-6-e-de-reduction-jusquau-28-02-2027-bon-de-reduction-en-magasin/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "e86581f4122e",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page35",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-35.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 35,
+      "marque": "la Laitière",
+      "produit": "Yaourt pâtissier",
+      "quantite": "1",
+      "prix": 4.69,
+      "promo": -1.41,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 2.08,
+      "remise_pct": 56,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-la-laitiere-de-0-6-euro-avec-envie-de-bien-manger-6/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/la-laitiere-0-6-e-de-reduction-jusquau-31-12-2024-offre-de-remboursement-sur-pc-sur-edbm-remb-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2498eccd4545",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page38",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-38.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 38,
+      "marque": "Milka",
+      "produit": "Chocolat au lait",
+      "quantite": "2",
+      "prix": 9.1,
+      "promo": -2.28,
+      "mecanique": null,
+      "opti": -1.8,
+      "prix_final": 5.03,
+      "remise_pct": 45,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-milka-de-1-8-euro-avec-ma-vie-en-couleurs-10/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "18115e70d549",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page56",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-56.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 56,
+      "marque": "Colgate",
+      "produit": "Brosse à dents",
+      "quantite": "2",
+      "prix": 9.5,
+      "promo": -3.23,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 5.67,
+      "remise_pct": 40,
+      "sources": [
+        {
+          "label": "Challenge Fid",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/colgate-de-0-60e-a-0-60e-de-reduction-jusquau-31-07-2026-offre-de-remboursement-sur-pc-et-application-sur-challenge-fid/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "edb0e26f8c62",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page58",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-58.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 58,
+      "marque": "CARREFOUR",
+      "produit": "Adoucissant",
+      "quantite": "2",
+      "prix": 4.5,
+      "promo": -0.9,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 3.1,
+      "remise_pct": 31,
+      "sources": [
+        {
+          "label": "Challenge Fid",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/carrefour-de-0-50e-a-0-50e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-challenge-fid-10/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "f0908d4d074b",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page59",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-59.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 59,
+      "marque": "GOURMET",
+      "produit": "Pâtée Perle",
+      "quantite": "2",
+      "prix": 13.1,
+      "promo": -3.93,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 7.97,
+      "remise_pct": 39,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-gourmet-de-0-6-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d910dd0549e8",
+      "enseigne": "Carrefour Market",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-carrefour-market-du-22-au-31-decembre-2026/#page60",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025carrefour-market2212202631122026S0C0autour-du-fromage-60.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 60,
+      "marque": "Albal",
+      "produit": "Film fraîcheur",
+      "quantite": "1",
+      "prix": 2.45,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 1.85,
+      "remise_pct": 24,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-albal-de-0-6-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "732065583f12",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page21",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-21.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 21,
+      "marque": "DELPEYRAT",
+      "produit": "Saumon fumé",
+      "quantite": "2",
+      "prix": 24.78,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -5.0,
+      "prix_final": 19.78,
+      "remise_pct": 20,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/delpeyrat-de-5-00e-a-5-00e-de-reduction-jusquau-31-12-2027-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8261891718bb",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page21",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-21.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 21,
+      "marque": "PETIT NAVIRE",
+      "produit": "Truite fumée",
+      "quantite": "1",
+      "prix": 8.0,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 7.0,
+      "remise_pct": 13,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/petit-navire-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "c5afff28505c",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page21",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-21.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 21,
+      "marque": "PETIT NAVIRE",
+      "produit": "Truite fumée",
+      "quantite": "2",
+      "prix": 16.0,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 13.0,
+      "remise_pct": 19,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/petit-navire-de-3-00e-a-3-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d1431d2becd0",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page21",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-21.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 21,
+      "marque": "Justin Bridou",
+      "produit": "Bâton de Berger",
+      "quantite": "4",
+      "prix": 13.96,
+      "promo": -4.75,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 8.21,
+      "remise_pct": 41,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/justin-bridou-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8cf657cac9d8",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page22",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-22.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 22,
+      "marque": "Herta",
+      "produit": "Jambon",
+      "quantite": "2",
+      "prix": 8.76,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 7.76,
+      "remise_pct": 11,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "65722af79f08",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page23",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-23.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 23,
+      "marque": "BORDEAU CHESNEL",
+      "produit": "Rillettes de poulet",
+      "quantite": "4",
+      "prix": 9.96,
+      "promo": -2.99,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 5.97,
+      "remise_pct": 40,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bordeau-chesnel-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "619b99d25e7b",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page23",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-23.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 23,
+      "marque": "CROUSTIPATE",
+      "produit": "Pâte à tarte",
+      "quantite": "1",
+      "prix": 3.26,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.3,
+      "prix_final": 2.96,
+      "remise_pct": 9,
+      "sources": [
+        {
+          "label": "Croustipate",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-croustipate-de-0-3-euro-avec-croustipate/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5f84aed6623a",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page23",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-23.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 23,
+      "marque": "Lustucru",
+      "produit": "Tagliatelles",
+      "quantite": "3",
+      "prix": 5.61,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 4.61,
+      "remise_pct": 18,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/lustucru-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "78e5eafff9f4",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page24",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-24.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 24,
+      "marque": "Mc Cain",
+      "produit": "Pickers",
+      "quantite": "6",
+      "prix": 17.88,
+      "promo": -6.08,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 9.8,
+      "remise_pct": 45,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/mc-cain-de-2-00e-a-2-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a54c877ed6d4",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page24",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-24.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 24,
+      "marque": "Tipiak",
+      "produit": "Coquilles St-Jacques",
+      "quantite": "1",
+      "prix": 7.99,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.5,
+      "prix_final": 6.49,
+      "remise_pct": 19,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/tipiak-de-1-50e-a-1-50e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1693011bdfcd",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page26",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-26.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 26,
+      "marque": "PRESIDENT",
+      "produit": "Emmental râpé",
+      "quantite": "5",
+      "prix": 17.45,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.75,
+      "prix_final": 15.71,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-president-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "0b13d9165e03",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page27",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-27.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 27,
+      "marque": "PRESIDENT",
+      "produit": "Crème fraîche",
+      "quantite": "2",
+      "prix": 3.66,
+      "promo": -1.1,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 1.96,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-president-de-0-6-euro-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5f081a9632e7",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page28",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-28.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 28,
+      "marque": "L'OR",
+      "produit": "Café en capsules",
+      "quantite": "2",
+      "prix": 6.58,
+      "promo": -2.24,
+      "mecanique": null,
+      "opti": -3.2,
+      "prix_final": 1.14,
+      "remise_pct": 83,
+      "sources": [
+        {
+          "label": "Bonus",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bonus-video-quizz-sur-la-marque-lor-de-1-euro-avec-coupon-network-appli-bonus-4/"
+        },
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-lor-de-2-2-euro-avec-coupon-network-appli/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "68e1f99305f0",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page28",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-28.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 28,
+      "marque": "Harrys",
+      "produit": "Pain beau & bon",
+      "quantite": "4",
+      "prix": 7.56,
+      "promo": -2.27,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 4.29,
+      "remise_pct": 43,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-harrys-de-1-euro-avec-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1f7c549fa5a4",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page30",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-30.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 30,
+      "marque": "COTE D'OR",
+      "produit": "Tablette Biscoff",
+      "quantite": "1",
+      "prix": 4.97,
+      "promo": -1.49,
+      "mecanique": null,
+      "opti": -1.3,
+      "prix_final": 2.18,
+      "remise_pct": 56,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-cote-dor-de-1-3-euro-avec-ma-vie-en-couleurs-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "63f241e872ea",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 31,
+      "marque": "PETIT NAVIRE",
+      "produit": "Thon au naturel",
+      "quantite": "2",
+      "prix": 11.1,
+      "promo": -3.33,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 6.77,
+      "remise_pct": 39,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/petit-navire-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "79ecbec95e3c",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 31,
+      "marque": "PETIT NAVIRE",
+      "produit": "Thon au naturel",
+      "quantite": "4",
+      "prix": 22.2,
+      "promo": -6.66,
+      "mecanique": null,
+      "opti": -3.0,
+      "prix_final": 12.54,
+      "remise_pct": 44,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/petit-navire-de-3-00e-a-3-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b7a9e24d8d2b",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page32",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-32.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 32,
+      "marque": "CIRIO",
+      "produit": "Sauce pizza",
+      "quantite": "2",
+      "prix": 1.98,
+      "promo": -0.67,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": -0.69,
+      "remise_pct": 135,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-cirio-de-0-5-euro-avec-fidme-courses-6/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-cirio-de-0-5-euro-10/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "3fca41447a33",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page33",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-33.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 33,
+      "marque": "BeLiN",
+      "produit": "Biscuits apéritif Croustilles",
+      "quantite": "3",
+      "prix": 5.79,
+      "promo": -1.97,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 2.62,
+      "remise_pct": 55,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-belin-de-1-2-euro-avec-ma-vie-en-couleurs-7/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "36317c996f52",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page38",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-38.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 38,
+      "marque": "Schweppes",
+      "produit": "Boisson aux agrumes",
+      "quantite": "4",
+      "prix": 6.68,
+      "promo": -1.67,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 4.01,
+      "remise_pct": 40,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-schweppes-de-1-euro-avec-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "759c2e92fb66",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page38",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-38.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 38,
+      "marque": "Schweppes",
+      "produit": "Boisson au pamplemousse",
+      "quantite": "2",
+      "prix": 3.14,
+      "promo": -0.79,
+      "mecanique": null,
+      "opti": -1.6,
+      "prix_final": 0.76,
+      "remise_pct": 76,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-schweppes-de-0-4-euro-avec-fidme-courses/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-schweppes-de-0-4-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "701d0b4b6709",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page38",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-38.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 38,
+      "marque": "Schweppes",
+      "produit": "Boisson au pamplemousse",
+      "quantite": "6",
+      "prix": 9.42,
+      "promo": -2.36,
+      "mecanique": null,
+      "opti": -6.3,
+      "prix_final": 0.76,
+      "remise_pct": 92,
+      "sources": [
+        {
+          "label": "fidme",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-schweppes-de-0-4-euro-avec-fidme-courses/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-schweppes-de-0-4-euro/"
+        },
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/schweppes-de-1-50e-a-1-50e-de-reduction-jusquau-31-07-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "e3d62905ad51",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page39",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-39.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 39,
+      "marque": "PEPSI",
+      "produit": "Soda",
+      "quantite": "2",
+      "prix": 2.3,
+      "promo": -0.58,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 0.73,
+      "remise_pct": 68,
+      "sources": [
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-pepsi-de-0-2-euro-avec-coupon-network-appli/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-pepsi-de-0-4-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b58acd956eb8",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page42",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-42.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 42,
+      "marque": "Maître CoQ",
+      "produit": "Wings party",
+      "quantite": "2",
+      "prix": 8.4,
+      "promo": -2.1,
+      "mecanique": null,
+      "opti": -1.5,
+      "prix_final": 4.8,
+      "remise_pct": 43,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-1-5-euro-avec-maitre-coq-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "26db6953ac3d",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page44",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-44.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 44,
+      "marque": "Granola",
+      "produit": "Biscuits cookies",
+      "quantite": "3",
+      "prix": 14.31,
+      "promo": -3.58,
+      "mecanique": null,
+      "opti": -1.8,
+      "prix_final": 8.93,
+      "remise_pct": 38,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-granola-de-1-8-euro-avec-ma-vie-en-couleurs/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "53177d73e4c0",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page45",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-45.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 45,
+      "marque": "finish",
+      "produit": "Capsules lave-vaisselle",
+      "quantite": "2",
+      "prix": 17.92,
+      "promo": -7.17,
+      "mecanique": null,
+      "opti": -1.1,
+      "prix_final": 9.65,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Challenge Fid",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/finish-de-1-10e-a-1-10e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-challenge-fid/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7b75369483f0",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page45",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-45.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 45,
+      "marque": "Soupline",
+      "produit": "Assouplissant Parfum",
+      "quantite": "2",
+      "prix": 12.54,
+      "promo": -5.02,
+      "mecanique": null,
+      "opti": -1.1,
+      "prix_final": 6.42,
+      "remise_pct": 49,
+      "sources": [
+        {
+          "label": "Bonus",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bonus-video-quizz-sur-la-marque-soupline-de-0-3-euro-avec-coupon-network-appli-bonus-2/"
+        },
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-soupline-de-0-9-euro-avec-coupon-network-appli/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d9c5795ac083",
+      "enseigne": "Intermarché",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-intermarche-du-22-au-31-decembre-2026-version-hyper/#page46",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025intermarche2212202631122026S0C0version-Hyper-46.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-22",
+      "fin": "2026-12-31",
+      "page": 46,
+      "marque": "Kleenex",
+      "produit": "Papier toilette",
+      "quantite": "1",
+      "prix": 7.89,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 6.89,
+      "remise_pct": 13,
+      "sources": [
+        {
+          "label": "Mes Défis Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/kleenex-de-1-00e-a-1-00e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-mes-defis-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "fa529b135931",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page8",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-8.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 8,
+      "marque": "Maître CoQ",
+      "produit": "Pintade farcie",
+      "quantite": "2",
+      "prix": 45.48,
+      "promo": -9.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 34.48,
+      "remise_pct": 24,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1e54b6035bd4",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page8",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-8.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 8,
+      "marque": "Maître CoQ",
+      "produit": "Farce cuisinée",
+      "quantite": "2",
+      "prix": 7.98,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 5.18,
+      "remise_pct": 35,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "3e8c1356f66d",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page11",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-11.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 11,
+      "marque": "BIGARD",
+      "produit": "Steak haché",
+      "quantite": "1",
+      "prix": 9.99,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -1.3,
+      "prix_final": 7.89,
+      "remise_pct": 21,
+      "sources": [
+        {
+          "label": "Bigard",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bigard-1-30-e-de-reduction-jusquau-31-12-2024-bon-de-reduction-a-imprimer-sur-bigard-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "72b7a1684c75",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page11",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-11.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 11,
+      "marque": "CHARAL",
+      "produit": "Sauce",
+      "quantite": "1",
+      "prix": 1.6,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 1.1,
+      "remise_pct": 31,
+      "sources": [
+        {
+          "label": "Charal",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-charal-de-0-5-euro-avec-charal-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "da5bc47b267c",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page25",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-25.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 25,
+      "marque": "PRESIDENT",
+      "produit": "Crème fraîche",
+      "quantite": "2",
+      "prix": 4.54,
+      "promo": -1.36,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 2.58,
+      "remise_pct": 43,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-president-de-0-6-euro-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8348a46085f1",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page25",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-25.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 25,
+      "marque": "Nature de Breton",
+      "produit": "Beurre moulé",
+      "quantite": "2",
+      "prix": 5.8,
+      "promo": -1.74,
+      "mecanique": null,
+      "opti": -1.4,
+      "prix_final": 2.66,
+      "remise_pct": 54,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-nature-de-breton-de-0-7-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "501d320cefb3",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 31,
+      "marque": "Dolce Gusto",
+      "produit": "Café en capsules néo",
+      "quantite": "2",
+      "prix": 8.38,
+      "promo": -2.85,
+      "mecanique": null,
+      "opti": -2.7,
+      "prix_final": 2.83,
+      "remise_pct": 66,
+      "sources": [
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-dolce-gusto-de-0-7-euro-avec-coupon-network-appli/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-dolce-gusto-de-1-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "6a2cfadbf462",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-31.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 31,
+      "marque": "Granola",
+      "produit": "Biscuits cookies",
+      "quantite": "3",
+      "prix": 14.61,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -1.8,
+      "prix_final": 9.16,
+      "remise_pct": 37,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-granola-de-1-8-euro-avec-ma-vie-en-couleurs/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "b65a7103b316",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page33",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-33.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 33,
+      "marque": "Herta",
+      "produit": "Jambon",
+      "quantite": "2",
+      "prix": 13.0,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 12.0,
+      "remise_pct": 8,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8e233822def3",
+      "enseigne": "Hyper U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-hyper-u-du-17-au-24-decembre-2026-repas-de-fetes/#page35",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-35.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 35,
+      "marque": "PEPSI",
+      "produit": "Soda",
+      "quantite": "2",
+      "prix": 2.3,
+      "promo": -0.58,
+      "mecanique": null,
+      "opti": -0.2,
+      "prix_final": 1.53,
+      "remise_pct": 34,
+      "sources": [
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-pepsi-de-0-2-euro-avec-coupon-network-appli/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a05b1ffc88bb",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page8",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-8-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 8,
+      "marque": "Maître CoQ",
+      "produit": "Pintade farcie",
+      "quantite": "2",
+      "prix": 45.48,
+      "promo": -9.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 34.48,
+      "remise_pct": 24,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "038751acaad1",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page8",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-8-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 8,
+      "marque": "Maître CoQ",
+      "produit": "Farce cuisinée",
+      "quantite": "2",
+      "prix": 7.98,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 5.18,
+      "remise_pct": 35,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5befcae49f2d",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page11",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-11-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 11,
+      "marque": "BIGARD",
+      "produit": "Steak haché",
+      "quantite": "1",
+      "prix": 9.99,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -1.3,
+      "prix_final": 7.89,
+      "remise_pct": 21,
+      "sources": [
+        {
+          "label": "Bigard",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bigard-1-30-e-de-reduction-jusquau-31-12-2024-bon-de-reduction-a-imprimer-sur-bigard-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "617115d7a53b",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page11",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-11-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 11,
+      "marque": "CHARAL",
+      "produit": "Sauce",
+      "quantite": "1",
+      "prix": 1.6,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 1.1,
+      "remise_pct": 31,
+      "sources": [
+        {
+          "label": "Charal",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-charal-de-0-5-euro-avec-charal-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7f2a9cf916cc",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page25",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-25-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 25,
+      "marque": "PRESIDENT",
+      "produit": "Crème fraîche",
+      "quantite": "2",
+      "prix": 4.54,
+      "promo": -1.36,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 2.58,
+      "remise_pct": 43,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-president-de-0-6-euro-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "4b11a841332a",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page25",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-25-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 25,
+      "marque": "Nature de Breton",
+      "produit": "Beurre moulé",
+      "quantite": "2",
+      "prix": 5.8,
+      "promo": -1.74,
+      "mecanique": null,
+      "opti": -1.4,
+      "prix_final": 2.66,
+      "remise_pct": 54,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-nature-de-breton-de-0-7-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "da8878d275d6",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-31-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 31,
+      "marque": "Dolce Gusto",
+      "produit": "Café en capsules néo",
+      "quantite": "2",
+      "prix": 8.38,
+      "promo": -2.85,
+      "mecanique": null,
+      "opti": -2.7,
+      "prix_final": 2.83,
+      "remise_pct": 66,
+      "sources": [
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-dolce-gusto-de-0-7-euro-avec-coupon-network-appli/"
+        },
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-dolce-gusto-de-1-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7ea1b6b675e6",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page31",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-31-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 31,
+      "marque": "Granola",
+      "produit": "Biscuits cookies",
+      "quantite": "3",
+      "prix": 14.61,
+      "promo": -3.65,
+      "mecanique": null,
+      "opti": -1.8,
+      "prix_final": 9.16,
+      "remise_pct": 37,
+      "sources": [
+        {
+          "label": "MVEC",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-granola-de-1-8-euro-avec-ma-vie-en-couleurs/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d1f5f71c9c4e",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page33",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-33-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 33,
+      "marque": "Herta",
+      "produit": "Jambon",
+      "quantite": "2",
+      "prix": 13.0,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 12.0,
+      "remise_pct": 8,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-herta-de-1-euro-8/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "a96f39bcbba7",
+      "enseigne": "Super U",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-super-u-du-17-au-24-decembre-2026-repas-de-fetes/#page35",
+      "page_image": "https:\\\\/\\\\/media.anti-crise.fr\\\\/2026\\\\/12\\\\/juin2025hyper-u1712202624122026S0C0repas-de-fetes-35-1.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-17",
+      "fin": "2026-12-24",
+      "page": 35,
+      "marque": "PEPSI",
+      "produit": "Soda",
+      "quantite": "2",
+      "prix": 2.3,
+      "promo": -0.58,
+      "mecanique": null,
+      "opti": -0.2,
+      "prix_final": 1.53,
+      "remise_pct": 34,
+      "sources": [
+        {
+          "label": "Appli CN",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-pc-et-application-sur-la-marque-pepsi-de-0-2-euro-avec-coupon-network-appli/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "951526ae05f3",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page41",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-41.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 41,
+      "marque": "Maître CoQ",
+      "produit": "Farce cuisinée",
+      "quantite": "2",
+      "prix": 9.58,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 6.78,
+      "remise_pct": 29,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "9f8c079a054b",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page42",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-42.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 42,
+      "marque": "Maître CoQ",
+      "produit": "Suprême de chapon",
+      "quantite": "2",
+      "prix": 20.38,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 18.38,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7898cbb0953c",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page42",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-42.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 42,
+      "marque": "Maître CoQ",
+      "produit": "Cuisses de chapon",
+      "quantite": "2",
+      "prix": 17.24,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 15.24,
+      "remise_pct": 12,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "403e4bc63b45",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page43",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-43.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 43,
+      "marque": "Maître CoQ",
+      "produit": "Rôti de chapon",
+      "quantite": "2",
+      "prix": 33.78,
+      "promo": -4.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 27.78,
+      "remise_pct": 18,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "423adbcd85d5",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page44",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-44.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 44,
+      "marque": "Maître CoQ",
+      "produit": "Sauce foie gras",
+      "quantite": "2",
+      "prix": 5.98,
+      "promo": -0.8,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 3.18,
+      "remise_pct": 47,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2f1e9fefec86",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page45",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-45.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 45,
+      "marque": "Maître CoQ",
+      "produit": "Rôti de dinde",
+      "quantite": "2",
+      "prix": 26.06,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 24.06,
+      "remise_pct": 8,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "4b87a1b5b18d",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page45",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-45.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 45,
+      "marque": "Maître CoQ",
+      "produit": "Rôti de dinde",
+      "quantite": "2",
+      "prix": 25.18,
+      "promo": -4.0,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 19.18,
+      "remise_pct": 24,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-2-euro-avec-maitre-coq-4/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "d917a2932ffa",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page49",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-49.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 49,
+      "marque": "Socopa",
+      "produit": "Filet mignon",
+      "quantite": "1",
+      "prix": 5.19,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 4.39,
+      "remise_pct": 15,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-socopa-de-0-8-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2eba5c1e9dda",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page50",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-50.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 50,
+      "marque": "Socopa",
+      "produit": "Pavés de rumsteck",
+      "quantite": "1",
+      "prix": 7.89,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.8,
+      "prix_final": 7.09,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-socopa-de-0-8-euro-6/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "f7ce06fccbcf",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page50",
+      "page_image": "https://media.anti-crise.fr/2026/11/juin2025leclerc1512202627122026S0C0saveurs-de-fin-dannee-50.jpg",
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 50,
+      "marque": "CHARAL",
+      "produit": "Sauce aux morilles",
+      "quantite": "1",
+      "prix": 1.65,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 1.15,
+      "remise_pct": 30,
+      "sources": [
+        {
+          "label": "Charal",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-charal-de-0-5-euro-avec-charal-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "5e1e0875ed20",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page63",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 63,
+      "marque": "Lou Pérac",
+      "produit": "Pérail de brebis",
+      "quantite": "1",
+      "prix": 3.55,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -1.55,
+      "prix_final": 2.0,
+      "remise_pct": 44,
+      "sources": [
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/lou-perac-0-55-e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        },
+        {
+          "label": "Emilien",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-lou-perac-de-1-euro-avec-emilien-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "82203c222b73",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page63",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 63,
+      "marque": "Fromagerie Milleret",
+      "produit": "L'Ortolan truffe",
+      "quantite": "1",
+      "prix": 4.45,
+      "promo": -1.34,
+      "mecanique": null,
+      "opti": -0.7,
+      "prix_final": 2.42,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Milleret",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-fromagerie-milleret-de-0-7-euro-avec-milleret/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "9f01a24d61b1",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page63",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 63,
+      "marque": "Fromagerie Milleret",
+      "produit": "L'Ortolan truffe",
+      "quantite": "2",
+      "prix": 8.9,
+      "promo": -2.67,
+      "mecanique": null,
+      "opti": -2.0,
+      "prix_final": 4.23,
+      "remise_pct": 52,
+      "sources": [
+        {
+          "label": "Milleret",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-fromagerie-milleret-de-2-euro-avec-milleret-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1c6251d5c997",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page100",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 100,
+      "marque": "Nature de Breton",
+      "produit": "Beurre moulé",
+      "quantite": "2",
+      "prix": 5.98,
+      "promo": -1.79,
+      "mecanique": null,
+      "opti": -1.4,
+      "prix_final": 2.79,
+      "remise_pct": 53,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-nature-de-breton-de-0-7-euro-2/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7c041f7028c2",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page100",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 100,
+      "marque": "PRESIDENT",
+      "produit": "Beurre motte",
+      "quantite": "2",
+      "prix": 6.3,
+      "promo": -1.89,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 3.21,
+      "remise_pct": 49,
+      "sources": [
+        {
+          "label": "EDBM",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-president-de-0-6-euro-avec-envie-de-bien-manger-2/"
+        },
+        {
+          "label": "EDBM (Remb)",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/president-0-6-e-de-reduction-jusquau-31-12-2024-offre-de-remboursement-sur-pc-sur-edbm-remb/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8e1eeb7217fc",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page100",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 100,
+      "marque": "PRESIDENT",
+      "produit": "Crème fraîche",
+      "quantite": "2",
+      "prix": 3.6,
+      "promo": -0.9,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 2.1,
+      "remise_pct": 42,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-president-de-0-6-euro-5/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "58233d10ad1e",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page102",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 102,
+      "marque": "Milka",
+      "produit": "Barres choco snack",
+      "quantite": "3",
+      "prix": 4.95,
+      "promo": 0.0,
+      "mecanique": null,
+      "opti": -0.5,
+      "prix_final": 4.46,
+      "remise_pct": 10,
+      "sources": [
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-milka-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "8060ba53a5df",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page102",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 102,
+      "marque": "Maître CoQ",
+      "produit": "Nuggets de poulet",
+      "quantite": "1",
+      "prix": 6.79,
+      "promo": -1.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 4.79,
+      "remise_pct": 29,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-1-euro-avec-maitre-coq-17/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "cfe8b3eed933",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page102",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 102,
+      "marque": "Maître CoQ",
+      "produit": "Cordons bleus",
+      "quantite": "1",
+      "prix": 7.65,
+      "promo": -1.0,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 5.65,
+      "remise_pct": 26,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-1-euro-avec-maitre-coq-17/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "64243122597c",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page102",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 102,
+      "marque": "Maître CoQ",
+      "produit": "Lamelles de kebab",
+      "quantite": "1",
+      "prix": 8.45,
+      "promo": -2.11,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 5.34,
+      "remise_pct": 37,
+      "sources": [
+        {
+          "label": "Maître Coq",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-a-imprimer-sur-la-marque-maitre-coq-de-1-euro-avec-maitre-coq-17/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "7e9ad0d619fc",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page110",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 110,
+      "marque": "FEVER-TREE",
+      "produit": "Boisson ginger beer",
+      "quantite": "2",
+      "prix": 5.0,
+      "promo": -1.25,
+      "mecanique": null,
+      "opti": -1.0,
+      "prix_final": 2.75,
+      "remise_pct": 45,
+      "sources": [
+        {
+          "label": "Bon Magasin",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bon-de-reduction-en-magasin-sur-la-marque-fever-tree-de-0-5-euro/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "1ec587ee616b",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page111",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 111,
+      "marque": "Colgate",
+      "produit": "Dentifrice",
+      "quantite": "3",
+      "prix": 11.01,
+      "promo": -4.4,
+      "mecanique": null,
+      "opti": -3.5,
+      "prix_final": 3.11,
+      "remise_pct": 72,
+      "sources": [
+        {
+          "label": "Parcours Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/colgate-de-2-40e-a-2-40e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-parcours-gagnants/"
+        },
+        {
+          "label": "10%",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/offre-de-remboursement-sur-application-sur-la-marque-colgate-de-10-pourcent-avec-10pourcent/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "f083ac4d6bc3",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page111",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 111,
+      "marque": "BiC",
+      "produit": "Rasoirs jetables",
+      "quantite": "2",
+      "prix": 9.96,
+      "promo": -3.98,
+      "mecanique": null,
+      "opti": -0.6,
+      "prix_final": 5.38,
+      "remise_pct": 46,
+      "sources": [
+        {
+          "label": "Parcours Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/bic-de-0-60e-a-0-60e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-parcours-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "25c271a4c3bc",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page112",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 112,
+      "marque": "always",
+      "produit": "Serviettes Discreet",
+      "quantite": "2",
+      "prix": 14.22,
+      "promo": -5.69,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 7.33,
+      "remise_pct": 48,
+      "sources": [
+        {
+          "label": "Parcours Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/always-de-1-20e-a-1-20e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-parcours-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "2bbfe02241bc",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page112",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 112,
+      "marque": "Swiffer",
+      "produit": "Balai Wetjet",
+      "quantite": "1",
+      "prix": 28.83,
+      "promo": -11.53,
+      "mecanique": null,
+      "opti": -2.3,
+      "prix_final": 15.0,
+      "remise_pct": 48,
+      "sources": [
+        {
+          "label": "Parcours Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/swiffer-de-2-30e-a-2-30e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-parcours-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    },
+    {
+      "id": "df5ae5d6a9cc",
+      "enseigne": "Leclerc",
+      "catalogue_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/",
+      "page_url": "https://anti-crise.fr/catalogue/catalogue-leclerc-du-15-au-27-decembre-2026/#page112",
+      "page_image": null,
+      "pdf_url": null,
+      "debut": "2026-12-15",
+      "fin": "2026-12-27",
+      "page": 112,
+      "marque": "Swiffer",
+      "produit": "Kit balai",
+      "quantite": "1",
+      "prix": 13.45,
+      "promo": -5.38,
+      "mecanique": null,
+      "opti": -1.2,
+      "prix_final": 6.87,
+      "remise_pct": 49,
+      "sources": [
+        {
+          "label": "Parcours Gagnants",
+          "url": "https://anti-crise.fr/les-bons-de-reduction/swiffer-de-1-20e-a-1-20e-de-reduction-jusquau-31-12-2026-offre-de-remboursement-sur-pc-et-application-sur-parcours-gagnants/"
+        }
+      ],
+      "vu_le": "2026-12-16"
+    }
+  ]
+}
